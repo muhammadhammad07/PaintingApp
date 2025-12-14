@@ -1,0 +1,20 @@
+<RCC>
+    <qresource prefix="/">
+        <!-- Icons -->
+        <file>icons/app_icon.png</file>
+        <file>icons/save_icon.png</file>
+        <file>icons/draw_icon.png</file>
+        <file>icons/platform_icon.png</file>
+        <file>icons/widgets_icon.png</file>
+        <file>icons/country_icon.png</file>
+        <file>icons/new_icon.png</file>
+        <file>icons/open_icon.png</file>
+        <file>icons/undo_icon.png</file>
+        <file>icons/redo_icon.png</file>
+        <file>icons/print_icon.png</file>
+        <file>icons/export_icon.png</file>
+
+        <!-- Styles -->
+        <file>styles/dark_style.qss</file>
+    </qresource>
+</RCC>
